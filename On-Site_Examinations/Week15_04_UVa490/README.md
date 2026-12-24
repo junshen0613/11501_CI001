@@ -9,7 +9,7 @@
 - **Submission Result:** Accepted (First Submission AC)
 - **Source Code (Initial/Fail):** N/A（本題首次提交即取得 Accepted，無退件之 Fail Code；第 5 節對照撰寫初期未對短行補空白且外層未記錄 `maxline` 的未完成草稿與最終完整 AC 版本）
 - **Source Code (Final/Accepted):** [src/UVa490.cpp](src/UVa490.cpp)
-- **Review Date:** 2026-12-08
+- **Review Date:** 2026-12-15
 
 ---
 
