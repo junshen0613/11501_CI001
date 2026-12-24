@@ -9,7 +9,7 @@
 - **Submission Result:** Accepted (Initial submission: Wrong Answer due to checking `((s + d) / 2) % 2 != 0` instead of `(s + d) % 2 != 0`)
 - **Source Code (Initial/Fail):** [src/UVa10812_fail.cpp](src/UVa10812_fail.cpp)
 - **Source Code (Final/Accepted):** [src/UVa10812.cpp](src/UVa10812.cpp)
-- **Review Date:** 2026-12-08
+- **Review Date:** 2026-12-15
 
 ---
 
