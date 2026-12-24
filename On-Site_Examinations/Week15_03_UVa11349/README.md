@@ -9,7 +9,7 @@
 - **Submission Result:** Accepted (First Submission AC)
 - **Source Code (Initial/Fail):** N/A（本題首次提交即取得 Accepted，無退件之 Fail Code；第 5 節對照撰寫初期使用 `int` 型別且未檢查負數元素的未完成草稿與最終 `long long` 中心對稱 AC 版本）
 - **Source Code (Final/Accepted):** [src/UVa11349.cpp](src/UVa11349.cpp)
-- **Review Date:** 2026-12-08
+- **Review Date:** 2026-12-15
 
 ---
 
