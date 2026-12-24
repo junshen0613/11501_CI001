@@ -5,8 +5,8 @@ using namespace std;
 
 int main()
 {
-    int x;
-    vector<int>s;
+    long long x;
+    vector<long long>s;
     while (cin >> x) {
         auto it = lower_bound(s.begin(), s.end(), x);
         s.insert(it, x);
