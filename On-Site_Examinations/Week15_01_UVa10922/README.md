@@ -9,7 +9,7 @@
 - **Submission Result:** Accepted (First Submission AC)
 - **Source Code (Initial/Fail):** N/A（本題首次提交即取得 Accepted，無退件之 Fail Code；第 5 節對照撰寫初期試圖使用整數型別讀入並將 `degree` 誤設為 `0` 的未完成草稿與最終字串位數和 AC 版本）
 - **Source Code (Final/Accepted):** [src/UVa10922.cpp](src/UVa10922.cpp)
-- **Review Date:** 2026-12-08
+- **Review Date:** 2026-12-15
 
 ---
 
